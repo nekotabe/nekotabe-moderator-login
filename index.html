@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ねこたべモデレーターログイン</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
+        h1 { color: #1a73e8; border-bottom: 2px solid #1a73e8; padding-bottom: 8px; }
+        h2 { margin-top: 24px; color: #5f6368; }
+        .box { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 16px; margin: 16px 0; }
+    </style>
+</head>
+<body>
+
+    <h1>ねこたべモデレーターログイン</h1>
+
+    <div class="box">
+        <h2>アプリの目的・概要</h2>
+        <p>「ねこたべモデレーターログイン」は、YouTubeチャンネル「ねこたべ」のモデレーター向け本人確認およびDiscordロール自動連携ツールです。</p>
+        <p>当アプリは、ログインしたユーザーのYouTubeチャンネルIDを取得し、あらかじめ登録されたモデレーターリスト（スプレッドシート）と照合を行います。照合が成功した場合、該当ユーザーのDiscordアカウントへモデレーター専用のロールを自動的に付与します。</p>
+    </div>
+
+    <div class="box">
+        <h2>利用するアクセス権限（OAuthスコープ）について</h2>
+        <p>当アプリでは、ユーザーの本人確認のために以下の権限のみを使用します。</p>
+        <ul>
+            <li><code>youtube.readonly</code>（YouTubeアカウントの基本情報の閲覧）</li>
+        </ul>
+        <p><small>※取得したチャンネルIDはモデレーター権限の判定のみに使用され、YouTubeチャンネルの設定変更、動画の投稿・編集・削除などを行うことは一切ありません。</small></p>
+    </div>
+
+    <div class="box">
+        <h2>プライバシーポリシー・利用規約</h2>
+        <p>本アプリは、取得したYouTubeチャンネルIDおよびDiscordアカウント情報をロール付与の照合目的以外で使用することはありません。取得したデータが第三者に提供されることはありません。</p>
+    </div>
+
+    <div class="box">
+        <h2>運営者・お問い合わせ</h2>
+        <p>運営：ねこたべチャンネル管理者</p>
+    </div>
+
+</body>
+</html>
